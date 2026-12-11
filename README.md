@@ -7,6 +7,11 @@
 
 ---
 
+XSS-SQL PAYLOADS
+https://github.com/quiche11/xss-sql-payloads
+
+---
+
 ## Содержание
 
 1. [Этапы соревнований](#этапы-соревнований)
