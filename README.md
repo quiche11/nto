@@ -211,8 +211,6 @@ SELECT * FROM users WHERE login = '' OR '1'='1' --' AND password = '';
 
 Защита: параметризованные запросы, ORM, экранирование.
 
-https://github.com/payload-box/sql-injection-payload-list
-
 ### XSS (Cross-Site Scripting)
 Внедрение JavaScript, выполняющегося в браузере жертвы.
 ```html
@@ -238,8 +236,6 @@ https://github.com/payload-box/sql-injection-payload-list
 - Загрузка файлов без проверки → веб-шелл.
 - SSRF, XXE, command injection, path traversal (`../../etc/passwd`).
 - Небезопасная десериализация.
-
-https://github.com/securityelites/xss-payload-list
 
 ---
 
